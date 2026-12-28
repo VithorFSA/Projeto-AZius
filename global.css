@@ -23,6 +23,16 @@ html{
   border-radius: 10px;
 }
 
+.parte2 .privacy-notice {
+  max-width: 420px;
+  margin: 0 20px;
+  color: #888;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+}
+
 .container-pai > :nth-child(1){
   width: 35%;
   height: 100%;
