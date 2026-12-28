@@ -1,4 +1,3 @@
-// Demonstração no navegador: para contas reais, valide os tokens no backend.
 const GOOGLE_CLIENT_ID = '446437390712-crblhq4mra859chqfsd1q2qct679j7jd.apps.googleusercontent.com';
 
 function conectado(n, mail) {
